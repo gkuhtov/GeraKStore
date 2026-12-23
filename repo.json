@@ -691,7 +691,7 @@
       "category": "Финансы",
       "appCateIndex": 11,
       "appUpdateTime": "2026-12-23T23:32:03+0800",
-      "versionDate": "2026-12-23T15:32:03Z",
+      "versionDate": "2026-12-23T15:34:24Z",
       "appName": "YOTA",
       "appVersion": "13.90",
       "appImage": "https://gkuhtov.github.io/GeraKStore/icons/ru.yota.selfcare.png",
@@ -714,7 +714,7 @@
       "versions": [
         {
           "version": "13.90",
-          "date": "2026-12-23T15:32:03Z",
+          "date": "2026-12-23T15:34:24Z",
           "downloadURL": "https://github.com/gkuhtov/GeraKStore/releases/download/gerastore-ru.yota.selfcare-13.90/YOTA.ipa",
           "size": 52134967,
           "appSize": 52134967,
