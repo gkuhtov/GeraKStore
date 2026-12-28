@@ -7,7 +7,7 @@
   "sourceLinkUrl": "https://github.com/gkuhtov/GeraKStore",
   "sourceImage": "https://gkuhtov.github.io/GeraKStore/icons/app_icon.png",
   "sourceDescription": "Каталог IPA приложений для GBox.",
-  "sourceUpdateTime": "2026-12-28T18:30:37+0800",
+  "sourceUpdateTime": "2026-12-28T18:35:22+0800",
   "appCategories": [
     "Игры",
     "Приложения",
@@ -769,6 +769,49 @@
           "category": "Игры",
           "localizedDescription": "⚙️Особенности⚙️\n\n🩷Прыжки через шипы и прочие способы испортить себе нервы.\n🩷Сотни попыток пройти один уровень.\n🩷Музыка, под которую вы будете умирать в ритм.\n\n🔺 Geometry Dash - игра, где один неверный тап отправляет вас в начало уровня. Терпение закончится раньше, чем попытки.",
           "iconURL": "https://gkuhtov.github.io/GeraKStore/icons/com.robtop.geometryjump.png"
+        }
+      ]
+    },
+    {
+      "appType": "SELF_SIGN",
+      "category": "Утилиты",
+      "appCateIndex": 2,
+      "appUpdateTime": "2026-12-28T18:35:22+0800",
+      "versionDate": "2026-12-28T10:35:22Z",
+      "appName": "INCY",
+      "appVersion": "2.8.0",
+      "appImage": "https://gkuhtov.github.io/GeraKStore/icons/llc.itdev.incy.png",
+      "appPackage": "https://github.com/gkuhtov/GeraKStore/releases/download/gerastore-llc.itdev.incy-2.8.0/INCY.ipa",
+      "appDescription": "⚙️Особенности⚙️\n\n🩷Импорт VPN-конфигураций.\n🩷Обновление списка серверов.\n🩷Контроль соединения и трафика.\n\n🌐 INCY - для тех, кому мало просто включить VPN. Теперь можно страдать с настройками профессионально.",
+      "name": "INCY",
+      "bundleIdentifier": "llc.itdev.incy",
+      "developerName": "ГЕРЫЧ",
+      "subtitle": "",
+      "localizedDescription": "⚙️Особенности⚙️\n\n🩷Импорт VPN-конфигураций.\n🩷Обновление списка серверов.\n🩷Контроль соединения и трафика.\n\n🌐 INCY - для тех, кому мало просто включить VPN. Теперь можно страдать с настройками профессионально.",
+      "iconURL": "https://gkuhtov.github.io/GeraKStore/icons/llc.itdev.incy.png",
+      "version": "2.8.0",
+      "downloadURL": "https://github.com/gkuhtov/GeraKStore/releases/download/gerastore-llc.itdev.incy-2.8.0/INCY.ipa",
+      "size": 88302880,
+      "appSize": 88302880,
+      "fileSize": 88302880,
+      "appFileSize": 88302880,
+      "human_file_size": "84.2 MB",
+      "minimumOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.8.0",
+          "date": "2026-12-28T10:35:22Z",
+          "downloadURL": "https://github.com/gkuhtov/GeraKStore/releases/download/gerastore-llc.itdev.incy-2.8.0/INCY.ipa",
+          "size": 88302880,
+          "appSize": 88302880,
+          "fileSize": 88302880,
+          "appFileSize": 88302880,
+          "human_file_size": "84.2 MB",
+          "appPlist": "https://gkuhtov.github.io/GeraKStore/plist/llc.itdev.incy.plist",
+          "minimumOSVersion": "15.0",
+          "category": "Утилиты",
+          "localizedDescription": "⚙️Особенности⚙️\n\n🩷Импорт VPN-конфигураций.\n🩷Обновление списка серверов.\n🩷Контроль соединения и трафика.\n\n🌐 INCY - для тех, кому мало просто включить VPN. Теперь можно страдать с настройками профессионально.",
+          "iconURL": "https://gkuhtov.github.io/GeraKStore/icons/llc.itdev.incy.png"
         }
       ]
     }
