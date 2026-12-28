@@ -7,7 +7,7 @@
   "sourceLinkUrl": "https://github.com/gkuhtov/GeraKStore",
   "sourceImage": "https://gkuhtov.github.io/GeraKStore/icons/app_icon.png",
   "sourceDescription": "Каталог IPA приложений для GBox.",
-  "sourceUpdateTime": "2026-12-23T23:32:03+0800",
+  "sourceUpdateTime": "2026-12-28T18:30:37+0800",
   "appCategories": [
     "Игры",
     "Приложения",
@@ -726,6 +726,49 @@
           "category": "Финансы",
           "localizedDescription": "⚙️Особенности⚙️\n\n🩷Настройка тарифа под себя.\n🩷Минуты, гигабайты и безлимиты.\n🩷Перенос остатков, чтобы хоть что-то осталось.\n\n📱 Yota - выбирайте, за что платить, следите, как тают гигабайты, и помните: деньги закончатся, а абонентская плата нет.",
           "iconURL": "https://gkuhtov.github.io/GeraKStore/icons/ru.yota.selfcare.png"
+        }
+      ]
+    },
+    {
+      "appType": "SELF_SIGN",
+      "category": "Игры",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-12-28T18:30:37+0800",
+      "versionDate": "2026-12-28T10:30:37Z",
+      "appName": "Geometry",
+      "appVersion": "2.11",
+      "appImage": "https://gkuhtov.github.io/GeraKStore/icons/com.robtop.geometryjump.png",
+      "appPackage": "https://github.com/gkuhtov/GeraKStore/releases/download/gerastore-com.robtop.geometryjump-2.11/Geometry.Dash.ipa",
+      "appDescription": "⚙️Особенности⚙️\n\n🩷Прыжки через шипы и прочие способы испортить себе нервы.\n🩷Сотни попыток пройти один уровень.\n🩷Музыка, под которую вы будете умирать в ритм.\n\n🔺 Geometry Dash - игра, где один неверный тап отправляет вас в начало уровня. Терпение закончится раньше, чем попытки.",
+      "name": "Geometry",
+      "bundleIdentifier": "com.robtop.geometryjump",
+      "developerName": "ГЕРЫЧ",
+      "subtitle": "",
+      "localizedDescription": "⚙️Особенности⚙️\n\n🩷Прыжки через шипы и прочие способы испортить себе нервы.\n🩷Сотни попыток пройти один уровень.\n🩷Музыка, под которую вы будете умирать в ритм.\n\n🔺 Geometry Dash - игра, где один неверный тап отправляет вас в начало уровня. Терпение закончится раньше, чем попытки.",
+      "iconURL": "https://gkuhtov.github.io/GeraKStore/icons/com.robtop.geometryjump.png",
+      "version": "2.11",
+      "downloadURL": "https://github.com/gkuhtov/GeraKStore/releases/download/gerastore-com.robtop.geometryjump-2.11/Geometry.Dash.ipa",
+      "size": 81682740,
+      "appSize": 81682740,
+      "fileSize": 81682740,
+      "appFileSize": 81682740,
+      "human_file_size": "77.9 MB",
+      "minimumOSVersion": "8.0",
+      "versions": [
+        {
+          "version": "2.11",
+          "date": "2026-12-28T10:30:37Z",
+          "downloadURL": "https://github.com/gkuhtov/GeraKStore/releases/download/gerastore-com.robtop.geometryjump-2.11/Geometry.Dash.ipa",
+          "size": 81682740,
+          "appSize": 81682740,
+          "fileSize": 81682740,
+          "appFileSize": 81682740,
+          "human_file_size": "77.9 MB",
+          "appPlist": "https://gkuhtov.github.io/GeraKStore/plist/com.robtop.geometryjump.plist",
+          "minimumOSVersion": "8.0",
+          "category": "Игры",
+          "localizedDescription": "⚙️Особенности⚙️\n\n🩷Прыжки через шипы и прочие способы испортить себе нервы.\n🩷Сотни попыток пройти один уровень.\n🩷Музыка, под которую вы будете умирать в ритм.\n\n🔺 Geometry Dash - игра, где один неверный тап отправляет вас в начало уровня. Терпение закончится раньше, чем попытки.",
+          "iconURL": "https://gkuhtov.github.io/GeraKStore/icons/com.robtop.geometryjump.png"
         }
       ]
     }
